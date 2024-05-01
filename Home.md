@@ -17,5 +17,6 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
 
 ## Systemaufbau 
 
-evtl. Komponentendiagramm
+![Systemübersicht](https://github.com/chantoEW/ProjektWinfo/assets/114980414/a7ba2f55-d390-4713-a09b-db67c439c055)
+
 
