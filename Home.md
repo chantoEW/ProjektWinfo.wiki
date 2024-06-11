@@ -21,7 +21,7 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
 
 ### Detailiertes Komponentendiagramm
 
-
+[Komponentendiagramm](https://github.com/chantoEW/ProjektWinfo/blob/main/Komponentendiagramm.drawio)  
 
 ## Projektlearnings
 - Aufgabenverwaltung: Die Projektarbeit mit zu vielen Tools ist nicht sinnvoll. Wir haben unsere Aufgaben zu Beginn des Projektes im Trello Board verwaltet. Da das Team überwiegend im Github unterwegs ist und zu viele Plattformen viel Pflegeaufwand mit sich bringen, haben wir uns dazu entschieden die Aufgaben in den Issues zu pflegen.
