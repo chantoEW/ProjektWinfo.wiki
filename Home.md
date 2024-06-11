@@ -1,6 +1,6 @@
 # Kundenverwaltung / CRM  
 
-In diesem Repository dokumentieren wir unsere technischen Tätigkeiten im Projekt "Erstellung einer Kundenverwaltung für die Autovermietung (Fall A)".  
+In diesem Repository dokumentieren wir unsere technischen Tätigkeiten im Projekt "Erstellung einer Kundenverwaltung und eines CRM-Systems für die Autovermietung (Fall A)".  
 Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle.w-hs.de/pluginfile.php/485234/mod_resource/content/3/20240411_Lastenheft_DVProjektWinfo_SS2024_Autovermietung.pdf)):  
 - A1: Kunde aufnehmen
 - A2: Kundendaten aktualisieren/löschen
