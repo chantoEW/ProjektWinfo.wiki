@@ -15,20 +15,33 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
 | Chantal Ewig | Kundenportal |
 | Joel Kerff | DB-System | 
 
-## Systemaufbau 
+## Technische Dokumentation
+
+### Systemaufbau 
 
 ![Systemübersicht](https://github.com/chantoEW/ProjektWinfo/assets/114980414/a7ba2f55-d390-4713-a09b-db67c439c055)
 
-### Detailiertes Komponentendiagramm
+**Detailiertes Komponentendiagramm:**[Komponentendiagramm](https://github.com/chantoEW/ProjektWinfo/blob/main/Komponentendiagramm.drawio)   
 
-[Komponentendiagramm](https://github.com/chantoEW/ProjektWinfo/blob/main/Komponentendiagramm.drawio)  
+### Einrichtungsanleitung
 
-## Projektlearnings
-- Aufgabenverwaltung: Die Projektarbeit mit zu vielen Tools ist nicht sinnvoll. Wir haben unsere Aufgaben zu Beginn des Projektes im Trello Board verwaltet. Da das Team überwiegend im Github unterwegs ist und zu viele Plattformen viel Pflegeaufwand mit sich bringen, haben wir uns dazu entschieden die Aufgaben in den Issues zu pflegen.
+**Benötigte Software**  
+- XAMPP  
+- IDE  
+- Browser  
+  
+**Implementierungen**  
+- DB-Musterdaten implementieren  
 
-## Risikoanalyse
+## Projekt Dokumentation
 
-### Technische Risiken  
+### Projektlearnings
+**Aufgabenverwaltung/-organisation**  
+- Die Projektarbeit mit zu vielen Tools ist nicht sinnvoll. Wir haben unsere Aufgaben zu Beginn des Projektes im Trello Board verwaltet. Da das Team überwiegend im Github unterwegs ist und zu viele Plattformen viel Pflegeaufwand mit sich bringen, haben wir uns dazu entschieden die Aufgaben in den Issues zu pflegen.
+
+### Risikoanalyse
+
+**Technische Risiken**  
 - Unvollständige Anforderungsanalyse (A1 - A4)  
 Risiko: Missverständnisse oder Lücken in den Anforderungen könnten zu einer unvollständigen oder fehlerhaften Implementierung führen.  
 Maßnahmen: Regelmäßige Abstimmungen mit den Stakeholdern, kontinuierliche Überprüfung und Validierung der Anforderungen, detaillierte Dokumentation im Lastenheft.  
@@ -39,7 +52,7 @@ Maßnahmen: Vorab-Kompatibilitätstests, Implementierung von Schnittstellen, Nut
 Risiko: Neue oder unerprobte Technologien könnten zu unerwarteten Problemen führen.  
 Maßnahmen: Verwendung bewährter Technologien, Durchführung von Prototyping und Machbarkeitsstudien.  
 
-### Sicherheitsrisiken
+**Sicherheitsrisiken**  
 - Datenschutzverletzungen (A1 - A4)  
 Risiko: Unsachgemäße Handhabung personenbezogener Daten könnte zu Datenschutzverletzungen und rechtlichen Konsequenzen führen.  
 Maßnahmen: Implementierung strenger Sicherheits- und Datenschutzrichtlinien, Schulung der Mitarbeiter, regelmäßige Audits und Penetrationstests.
@@ -47,7 +60,7 @@ Maßnahmen: Implementierung strenger Sicherheits- und Datenschutzrichtlinien, Sc
 Risiko: Unautorisierte Benutzer könnten auf sensible Kundendaten zugreifen.  
 Maßnahmen: Einsatz von Rollen- und Rechtemanagement, Zwei-Faktor-Authentifizierung, Verschlüsselung sensibler Daten.  
 
-### Projektmanagementrisiken
+**Projektmanagementrisiken**  
 - Zeitplanüberschreitungen (A1 - A4)  
 Risiko: Verzögerungen bei der Fertigstellung einzelner Projektphasen könnten den gesamten Projektzeitplan gefährden.  
 Maßnahmen: Erstellung eines detaillierten Projektplans, regelmäßiges Monitoring des Projektfortschritts, Pufferzeiten einplanen.
@@ -55,7 +68,7 @@ Maßnahmen: Erstellung eines detaillierten Projektplans, regelmäßiges Monitori
 Risiko: Unerwartete Kostensteigerungen könnten das Budget überschreiten.  
 Maßnahmen: Detaillierte Budgetplanung, kontinuierliches Kostencontrolling, Identifikation und Implementierung von Kostensenkungspotenzialen.  
 
-### Operative Risiken
+**Operative Risiken**  
 - Benutzerakzeptanz (A4)  
 Risiko: Die Nutzer könnten das neue System nicht akzeptieren oder Schwierigkeiten bei der Bedienung haben.  
 Maßnahmen: Benutzerfreundliche Gestaltung der Oberfläche, umfassende Schulungen, Einbindung der Nutzer in die Entwicklungsphase.
@@ -63,7 +76,7 @@ Maßnahmen: Benutzerfreundliche Gestaltung der Oberfläche, umfassende Schulunge
 Risiko: Das System könnte nicht ausreichend skalierbar sein, um zukünftigen Anforderungen gerecht zu werden.  
 Maßnahmen: Planung und Implementierung einer skalierbaren Architektur, regelmäßige Performance-Tests.  
 
-### Externe Risiken
+**Externe Risiken**  
 - Änderungen gesetzlicher Rahmenbedingungen (A1 - A4)  
 Risiko: Gesetzesänderungen könnten Anpassungen im System erfordern, die nicht geplant waren.  
 Maßnahmen: Kontinuierliche Beobachtung der rechtlichen Rahmenbedingungen, flexible Systemarchitektur zur schnellen Implementierung notwendiger Änderungen.
