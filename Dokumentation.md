@@ -15,6 +15,14 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
 | Chantal Ewig | Kundenportal |
 | Joel Kerff | DB-System | 
 
+## Marketing 
+   
+Hier werden die Marketingaktionen dokumentiert:  
+| Name | Rabatt |
+| ---- | ------ |
+| Aktion 1 | 5% |
+| Aktion 2 | 10% |  
+
 ## Technische Dokumentation
 
 ### Systemaufbau 
