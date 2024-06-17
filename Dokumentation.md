@@ -20,8 +20,8 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
 Hier werden die Marketingaktionen dokumentiert:  
 | Name | Rabatt |
 | ---- | ------ |
-| [Aktion 1](###Aktion 1) | 5% |
-| [Aktion 2](###Aktion 2) | 10% |  
+| [Aktion 1](https://github.com/chantoEW/ProjektWinfo/wiki/Dokumentation#aktion-1) | 5% |
+| [Aktion 2](https://github.com/chantoEW/ProjektWinfo/wiki/Dokumentation#aktion-2) | 10% |  
 
 ### Aktion 1
 
