@@ -35,17 +35,30 @@ Hier werden die Marketingaktionen dokumentiert:
 
 **Detailiertes Komponentendiagramm:**[Komponentendiagramm](https://github.com/chantoEW/ProjektWinfo/blob/main/Komponentendiagramm.drawio)   
 
-### Einrichtungsanleitung
+### Verwendete Software
 
 **Benötigte Software**  
 - XAMPP  
 - IDE  
 - Browser  
-  
-**Implementierungen**  
-- DB-Musterdaten implementieren  
+- Composer für PHPMailer
+- grafana
 
-## Projekt Dokumentation
+### Einrichtung Composer für PHPMailer
+Um von der eingerichteten Mailadresse autovermietung.jomaface@outlook.de E-Mails mit einem php-Skript versenden zu können, muss der PHPMailer für XAMPP wie folgt installiert werden:
+- Download und Installation von "Composer": https://getcomposer.org/download/
+- Installation ins "php"-Verzeichnis von XAMPP
+- per CMD-Befehl im Projekt-Verzeichnis "composer require phpmailer/phpmailer" ausführen
+- der dadurch erstellte "vendor"-Order muss nun ausgeschnitten und in "C:/XAMPP/php" eingefügt werden
+- anschließend kann der Mailversand durch die php-Skripte erfolgen
+
+### Einrichtung grafana
+Um die Auswertungen der aktuellen Daten aus der Datenbank für die Marketingabteilung darstellen zu können, wird grafana benötigt und muss wie folgt eingerichtet werden:
+- grafana herunterladen und installieren: https://grafana.com/grafana/download?platform=windows (Version 11.0)
+- grafana ist nach der Installation über localhost:3000 erreichbar
+- über die genannte URL mit Benutzer admin und Passwort admin anmelden und Kennwort neu vergeben
+- in der Übersicht "Data Source" die Datenbankverbindung hinzufügen
+- nun kann das erstellte Dashboard per .json-Datei importiert werden
 
 ### Projektlearnings
 **Aufgabenverwaltung/-organisation**  
