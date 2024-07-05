@@ -60,6 +60,8 @@ Um die Auswertungen der aktuellen Daten aus der Datenbank für die Marketingabte
 - in der Übersicht "Data Source" die Datenbankverbindung hinzufügen
 - nun kann das erstellte Dashboard per .json-Datei importiert werden
 
+### Realisierung der 
+
 ### Projektlearnings
 **Aufgabenverwaltung/-organisation**  
 - Die Projektarbeit mit zu vielen Tools ist nicht sinnvoll. Wir haben unsere Aufgaben zu Beginn des Projektes im Trello Board verwaltet. Da das Team überwiegend im Github unterwegs ist und zu viele Plattformen viel Pflegeaufwand mit sich bringen, haben wir uns dazu entschieden die Aufgaben in den Issues zu pflegen.
