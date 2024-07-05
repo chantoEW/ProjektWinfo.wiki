@@ -15,18 +15,6 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
 | Chantal Ewig | Kundenportal |
 | Joel Kerff | DB-System | 
 
-## Marketing 
-   
-Hier werden die Marketingaktionen dokumentiert:  
-| Name | Rabatt |
-| ---- | ------ |
-| [Aktion 1](https://github.com/chantoEW/ProjektWinfo/wiki/Dokumentation#aktion-1) | 5% |
-| [Aktion 2](https://github.com/chantoEW/ProjektWinfo/wiki/Dokumentation#aktion-2) | 10% |  
-
-### Aktion 1
-
-### Aktion 2
-
 ## Technische Dokumentation
 
 ### Systemaufbau 
