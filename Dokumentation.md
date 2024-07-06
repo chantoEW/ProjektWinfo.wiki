@@ -7,6 +7,16 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
 - A3: Kundendaten auswerten
 - A4: Marketingaktionen durchführen
 
+## Zieldefinition
+
+"Unser Team von 4 Personen wird bis zum 08.07.2024 ein CRM-System und ein Kundenportal für eine Autovermietung entwickeln und implementieren. Die Systeme basieren auf den Anforderungen und Spezifikationen des Lastenhefts. Der Erfolg wird durch die Abnahme des Kunden und die Erfüllung der im Lastenheft definierten Kriterien gemessen."
+
+- Spezifisch: Wir werden ein CRM-System und ein Kundenportal für eine Autovermietung basierend auf den Anforderungen im Lastenheft entwickeln.  
+- Messbar: Die Fertigstellung des CRM-Systems und des Kundenportals erfolgt anhand der Abnahme durch den Kunden gemäß den im Lastenheft definierten Anforderungen und Spezifikationen. Zudem werden regelmäßige Zwischenziele und Meilensteine festgelegt, um den Fortschritt zu überwachen.  
+- Attraktiv: Die Entwicklung des CRM-Systems und des Kundenportals wird die Kundenbindung verbessern und die Effizienz der internen Prozesse der Autovermietung steigern. Dadurch wird die Kundenzufriedenheit erhöht und die Verwaltung erleichtert.  
+- Realistisch: Mit einem Team von 4 qualifizierten Personen und einer klaren Aufteilung der Aufgaben sowie einer realistischen Zeitplanung ist die Entwicklung des CRM-Systems und des Kundenportals im vorgegebenen Zeitrahmen machbar.  
+- Terminiert: Das Projekt wird bis zum 08.07.2024 abgeschlossen sein.
+
 ## Ansprechpartner  
 | Name | System |
 | ---- | ------ |
