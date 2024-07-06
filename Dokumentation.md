@@ -48,7 +48,7 @@ Um die Auswertungen der aktuellen Daten aus der Datenbank für die Marketingabte
 - in der Übersicht "Data Source" die Datenbankverbindung hinzufügen
 - nun kann das erstellte Dashboard per .json-Datei importiert werden
 
-### Realisierung der 
+##Prjektdokumentation
 
 ### Projektlearnings
 **Aufgabenverwaltung/-organisation**  
