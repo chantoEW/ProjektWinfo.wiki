@@ -57,9 +57,7 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
   
 *Starten des CRM-Systems*  
 -[] Datei "index.html" starten
-
 -[] Anmelden mit User: JoelKerff Passwort: test1234 für Marketing-Bereich
-
 -[] Anmelden mit User: MaxWehning Passwort: test1234 für Verwaltungs-Bereich
 
 
