@@ -56,9 +56,9 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
   -[] Login über Anmeldedaten und "Login"-Button  
   
 *Starten des CRM-Systems*  
-- [] Datei "index.html" starten
-- [] Anmelden mit User: JoelKerff Passwort: test1234 für Marketing-Bereich
-- [] Anmelden mit User: MaxWehning Passwort: test1234 für Verwaltungs-Bereich
+- [ ] Datei "index.html" starten
+- [ ] Anmelden mit User: JoelKerff Passwort: test1234 für Marketing-Bereich
+- [ ] Anmelden mit User: MaxWehning Passwort: test1234 für Verwaltungs-Bereich
 
 
 ### Einrichtung Composer für PHPMailer
