@@ -76,6 +76,14 @@ Um die Auswertungen der aktuellen Daten aus der Datenbank für die Marketingabte
 
 ## Prjektdokumentation
 
+### Hilfsmittel
+  
+- ChatGPT  
+- Gemini  
+- Know-How 
+   - aus der Praxis (aus der täglichen Arbeit im Ausbildungsbetrieb)  
+   - aus der Theorie (Diagramme und Methoden des Projektmanagements bei Kruse & Herding)  
+
 ### Projektlearnings
 **Aufgabenverwaltung/-organisation**  
 - Die Projektarbeit mit zu vielen Tools ist nicht sinnvoll. Wir haben unsere Aufgaben zu Beginn des Projektes im Trello Board verwaltet. Da das Team überwiegend im Github unterwegs ist und zu viele Plattformen viel Pflegeaufwand mit sich bringen, haben wir uns dazu entschieden die Aufgaben in den Issues zu pflegen.
