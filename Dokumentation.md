@@ -44,7 +44,7 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
 
 ### System-Einrichtungsleitfaden (Checkliste)
 
--[ ] IDE oder Quelltexteditor (z.B. Intellij oder VS Code) downloaden  
+-[_] IDE oder Quelltexteditor (z.B. Intellij oder VS Code) downloaden  
 -[] Github Repository in IDE clonen (Zugriff auf Github-Repo wird benötigt)   
 -[] [XAMPP Downloaden](https://www.apachefriends.org/de/download.html)  
 -[] XAMPP öffnen -> MySQL Admin: Importieren der Datenbank mit [DB-Datei](https://w-hs.sciebo.de/f/316459423)    
