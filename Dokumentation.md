@@ -42,6 +42,22 @@ Das Projekt beinhaltet 4 Geschäftsanwendungsfälle ([Lastenheft](https://moodle
 - Composer für PHPMailer
 - grafana
 
+### System-Einrichtungsleitfaden (Checkliste)
+
+-[] IDE oder Quelltexteditor (z.B. Intellij oder VS Code) downloaden  
+-[] Github Repository in IDE clonen (Zugriff auf Github-Repo wird benötigt)   
+-[] [XAMPP Downloaden](https://www.apachefriends.org/de/download.html)  
+-[] XAMPP öffnen -> MySQL Admin: Importieren der Datenbank mit [DB-Datei](https://w-hs.sciebo.de/f/316459423)    
+-[] XAMPP Apache und MySQL starten  
+  
+*Starten des Kundensystems*  
+-[] Datei "login.html" starten  
+  -[] Registrieren über "Registrieren"-Button  
+  -[] Login über Anmeldedaten und "Login"-Button  
+  
+*Starten des CRM-Systems*  
+-[] 
+
 ### Einrichtung Composer für PHPMailer
 Um von der eingerichteten Mailadresse autovermietung.jomaface@outlook.de E-Mails mit einem php-Skript versenden zu können, muss der PHPMailer für XAMPP wie folgt installiert werden:
 - Download und Installation von "Composer": https://getcomposer.org/download/
